@@ -32,6 +32,20 @@ The timing capacitor repeatedly charges and discharges through the resistor netw
 
 Adjusting the potentiometer changes the effective resistance, thereby controlling the time period and blinking frequency of the LED.
 
+
+## Circuit Diagram
+
+![Circuit Diagram](circuit_diagram.jpeg)
+
+## NE555 Internal Block Diagram
+
+![NE555 Internal Block Diagram](NE555_internal_block_diagram.jpeg)
+
+## Hardware Implementation
+
+![Hardware Implementation](Hardware-Implementation.jpg)
+
+
 ## Theoretical Calculations
 
 Time period:
