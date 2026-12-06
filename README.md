@@ -54,7 +54,7 @@ Calculated frequency = 1.02 Hz
 ## Results
 
 | Parameter | Value |
-|---|---|
+|---|----|
 | Operating Mode | Astable |
 | Supply Voltage | 9 V |
 | Theoretical Frequency | 1.02 Hz |
