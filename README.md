@@ -43,7 +43,7 @@ Adjusting the potentiometer changes the effective resistance, thereby controllin
 
 ## Hardware Implementation
 
-![Hardware Implementation](Hardware-Implementat.jpg)
+![Hardware Implementation](Hardware-Implementation.jpg)
 
 
 ## Theoretical Calculations
