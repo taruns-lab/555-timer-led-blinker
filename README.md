@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Designed and implemented a hardware-based LED blinking circuit using the NE555 timer IC in astable mode. The blinking frequency can be adjusted by varying the resistance using a potentiometer.
+Designed and implemented a PCB-Based LED blinking circuit using the NE555 timer IC in astable mode. The blinking frequency can be adjusted by varying the resistance using a potentiometer.
 
 ## Objective
 
@@ -20,6 +20,7 @@ Designed and implemented a hardware-based LED blinking circuit using the NE555 t
 - Capacitor (10 nF)
 - LED
 - 9V Battery
+- PCB
 - Breadboard
 - Connecting wires
 
@@ -66,6 +67,7 @@ The circuit successfully generated continuous pulses and demonstrated adjustable
 
 ## Skills Demonstrated
 
+- PCB Assembly and Soldering
 - Analog Circuit Design
 - Hardware Prototyping
 - Electronic Components
